@@ -22,7 +22,7 @@ header{position:sticky;top:0;z-index:100;background:#ffffffee;backdrop-filter:bl
 .btn.secondary{background:#fff}
 .quick{font-size:13px;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap}.quick a:first-child{color:var(--primary);font-weight:700}
 .profile-card{background:#fff;border:1px solid var(--border);border-radius:24px;padding:32px;box-shadow:0 25px 65px #252b5c14}
-.avatar{width:105px;height:105px;border-radius:50%;display:grid;place-items:center;background:#eeecff;color:var(--primary);font-size:34px;font-weight:800}
+.avatar{width:105px;height:105px;border-radius:50%;overflow:hidden;background:#eeecff;display:grid;place-items:center}.avatar img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block}
 .profile-card h2{margin-top:17px}.profile-card>p{color:var(--muted);font-size:14px}.line{border-top:1px solid var(--border);margin:22px 0}
 .profile-row{padding:10px 0;display:flex;justify-content:space-between;gap:15px;border-bottom:1px solid #f0f1f5;font-size:12px}.profile-row span{color:var(--muted)}.profile-row b{text-align:right}
 .section{padding:90px 0}.light{background:var(--light)}
